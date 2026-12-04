@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms swiftx_reentrancy_blocked
+#print axioms swiftx_underpaid_rejected
+#print axioms swiftx_zero_owner_rejected
+#print axioms swiftx_mint_preserves_cap
+#print axioms swiftx_mint_conserves_supply_diff
+end LeanVerify
